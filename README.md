@@ -1,3 +1,6 @@
+
+%%writefile README.md
+
 # Inventory Management System
 
 ## Project Overview
